@@ -1,0 +1,13 @@
+- insert:
+    - id: cache-guard
+      name: dsh-cache-guard-xq
+      inject:
+        - webServer
+        - llm
+        - agents
+      config:
+        enabled: true
+        highSensitivity: true
+        skipNoCacheModels: true
+        cancelOnAlert: true
+        disabledWorkspaces: []

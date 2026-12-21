@@ -1,0 +1,6 @@
+node_modules/
+_backups/
+dist/
+pnpm-debug.log
+.DS_Store
+Thumbs.db

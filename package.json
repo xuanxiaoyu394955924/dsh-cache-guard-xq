@@ -1,0 +1,29 @@
+{
+  "name": "dsh-cache-guard-xq",
+  "version": "0.3.3",
+  "private": false,
+  "type": "module",
+  "description": "Prompt-cache anomaly detection and broad-cause classification with GUI config.",
+  "author": "xuanxiaoyu394955924",
+  "license": "MIT",
+  "keywords": ["dsh-plugin", "dsh-bundle", "prompt-cache", "cache", "monitoring"],
+  "homepage": "https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq.git" },
+  "bugs": { "url": "https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq/issues" },
+  "main": "./index.js",
+  "exports": { ".": "./index.js", "./client": "./client.js", "./cordis.patch.yml": "./cordis.patch.yml" },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "README.md", "LICENSE", "!**/*.bak", "!**/*.bak-*", "!dist"],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0",
+    "react": "^18.3.1"
+  },
+  "peerDependenciesMeta": { "react": { "optional": true } },
+  "dsh": {
+    "engines": { "dsh": "^0.3.0-rc.4" },
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "inject": ["@deepseek-ai/dsh-client-locale", "@deepseek-ai/dsh-client-ui-settings", "@deepseek-ai/dsh-client-ui-plugin-manager"],
+      "platform": "web"
+    }
+  }
+}
