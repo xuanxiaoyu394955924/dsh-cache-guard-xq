@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt-cache guard",
+    "description": "Warns a session when prompt-cache reuse breaks down: when a request's cache hit rate is below 50% and its uncached tokens reach the threshold for that context size, it shows a warning at the top of the session with the likely cause (image offload, system-prompt or tool-list change, cold start, idle expiry), and by default stops the rest of that turn. Routine monitoring runs locally on session events and usage data and never calls a model. After installing and restarting DSH, use the Plugins page for the global switch, sensitivity, a backup model and disabled workspaces; the controls at the top of a session toggle that session, pick a time range, and run Inspect to produce a diagnostic report. Only Inspect with a backup model configured sends the session's statistics and system-prompt diff summary to that model; with the backup model empty, Inspect runs local rule analysis only."
+  }
+}
