@@ -1,9 +1,9 @@
 {
   "name": "dsh-cache-guard-xq",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "private": false,
   "type": "module",
-  "description": "Prompt-cache anomaly detection and broad-cause classification with GUI config.",
+  "description": "Session prompt-cache loss alerts: warns on cache misses, names likely causes, and writes an on-demand diagnostic report.",
   "author": "xuanxiaoyu394955924",
   "license": "MIT",
   "keywords": ["dsh-plugin", "dsh-bundle", "prompt-cache", "cache", "monitoring"],
@@ -11,8 +11,8 @@
   "repository": { "type": "git", "url": "git+https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq.git" },
   "bugs": { "url": "https://github.com/xuanxiaoyu394955924/dsh-cache-guard-xq/issues" },
   "main": "./index.js",
-  "exports": { ".": "./index.js", "./client": "./client.js", "./cordis.patch.yml": "./cordis.patch.yml" },
-  "files": ["index.js", "client.js", "cordis.patch.yml", "README.md", "LICENSE", "!**/*.bak", "!**/*.bak-*", "!dist"],
+  "exports": { ".": "./index.js", "./client": "./client.js", "./cordis.patch.yml": "./cordis.patch.yml", "./locale/*.json": "./locale/*.json" },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "README.md", "LICENSE", "!**/*.bak", "!**/*.bak-*", "!dist"],
   "peerDependencies": {
     "@deepseek-ai/schemastery": "^3.19.0",
     "react": "^18.3.1"
